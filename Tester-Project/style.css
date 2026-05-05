@@ -1,0 +1,56 @@
+/* Separated CSS file if needed, but for now styles are embedded in HTML for simplicity as per plan, 
+   however, I will put the specific dynamic styles here or just general resets if I decide to split.
+   Let's stick to the plan and put the main styles here to keep it clean. */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+h1 {
+    margin-top: 0;
+    color: #333;
+}
+
+#instructions {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+#time-display {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#game-area {
+    width: 80vw;
+    height: 60vh;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+#shape {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: absolute;
+    display: none;
+    cursor: pointer;
+    transition: transform 0.1s ease; /* Subtle click effect */
+}
+
+#shape:active {
+    transform: scale(0.95);
+}
